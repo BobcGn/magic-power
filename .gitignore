@@ -1,0 +1,23 @@
+# Local session, editor, and build files
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+target/
+*.exe
+*.pdb
+*.dmp
+
+# Private hardware evidence and interview notes
+.local/
+captures/
+*.log
+*.etl
+*.pcap*
+*.bin
+*.jsonl
+*.ndjson
+*.csv
