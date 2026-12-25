@@ -15,7 +15,7 @@ foreach ($tool in @('git', 'rustc', 'cargo')) {
 }
 
 # Only candidate PnP nodes, not proof of a raw HID interface or a clean driver stack.
-$pattern = '(?i)VID[&_](?:0001|0002)?(?:004C|05AC)&PID[&_](0269|0323|030D|0310)(?:[&\\]|$)'
+$pattern = '(?i)VID[&_](?:0001|0002)?(?:004C|05AC)[&_]PID[&_](0269|0323|030D|0310)(?:[&\\]|$)'
 $nodes = @(Get-PnpDevice -PresentOnly | Where-Object {
     $_.InstanceId -match '^(HID|BTHENUM)\\' -and $_.InstanceId -match $pattern
 })
